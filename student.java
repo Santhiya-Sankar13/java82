@@ -17,4 +17,9 @@ public class student {
         s1.mark = 96;
         s1.studentdetials();
     }
+
+    public void display() {
+        // TODO Auto-generated method stub
+        throw new UnsupportedOperationException("Unimplemented method 'display'");
+    }
 }

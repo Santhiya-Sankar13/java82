@@ -1,0 +1,32 @@
+class studentsg {
+    private String name;
+    private int marks;
+
+    public void setName(String name) {
+        this.name = name;
+    }
+
+    public String getName() {
+        return name;
+    }
+
+    public void setMarks(int marks) {
+        if (marks > 0 && marks <= 100) {
+            this.marks = marks;
+        } else {
+            System.out.println("invalid marks:");
+        }
+    }
+
+    public int getMarks() {
+        return marks;
+    }
+
+    public static void main(String[] args) {
+        studentsg s = new studentsg();
+        s.setName("SANTHIYA");
+        s.setMarks(90);
+        System.out.println("Name:" + s.getName());
+        System.out.println("Marks:" + s.getMarks());
+    }
+}
