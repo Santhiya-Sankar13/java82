@@ -1,0 +1,6 @@
+/**
+ * Human
+ */
+public class Human {
+
+}
