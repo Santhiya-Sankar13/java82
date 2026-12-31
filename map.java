@@ -7,7 +7,7 @@ public class map {
         students.put(102, "xyz");
         students.put(103, "lmn");
         students.put(104, "spq");
-        System.out.println("Displkay all students records");
+        System.out.println("Display all students records");
         for (Map.Entry<Integer, String> entry : students.entrySet()) {
             System.out.println(entry.getKey() + " = " + entry.getValue());
         }
